@@ -1,0 +1,122 @@
+.hero {
+  grid-template-columns: 1fr 0.9fr;
+  min-height: 348px;
+  border-radius: 22px;
+  background:
+    radial-gradient(ellipse at 82% 75%, #294739, transparent 60%), #172c23;
+}
+
+.hero-copy {
+  padding: 42px 54px 48px;
+}
+
+.hero-copy h1 {
+  font-size: clamp(3rem, 6.2vw, 5.4rem);
+  font-weight: 750;
+  line-height: 0.95;
+  letter-spacing: -0.08em;
+}
+
+.hero-copy em {
+  color: #d7fa80;
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+.hero-copy p {
+  max-width: 31ch;
+  margin-block: 21px 24px;
+  color: #d6e2d9;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.orbit {
+  position: absolute;
+  top: 50%;
+  left: 48%;
+  border: 1px solid #c6e5ae46;
+  border-radius: 50%;
+  transform: translate(-50%, -50%) rotate(-29deg);
+}
+
+.orbit-outer {
+  width: 120%;
+  height: 78%;
+}
+.orbit-middle {
+  width: 100%;
+  height: 59%;
+}
+.orbit-inner {
+  width: 80%;
+  height: 40%;
+}
+
+.orbit-dot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #d7fa80;
+  box-shadow: 0 0 25px #d7fa8080;
+}
+
+.orbit-dot-top {
+  top: 22%;
+  right: 13%;
+}
+.orbit-dot-bottom {
+  bottom: 21%;
+  left: 13%;
+  width: 7px;
+  height: 7px;
+  background: #d1befa;
+}
+
+.hero-tile {
+  position: absolute;
+  top: 50%;
+  left: 48%;
+  width: clamp(105px, 13.6vw, 188px);
+  border: 1px solid #e6ffa7;
+  border-radius: 26%;
+  background: linear-gradient(145deg, #e8ffa9, #c6ee6b 70%, #a6d656);
+  box-shadow:
+    7px 8px 0 #85a74f,
+    13px 17px 0 #11241b,
+    20px 24px 38px #0a1916a6;
+  transform: translate(-50%, -54%) rotate(-14deg);
+}
+
+.hero-tile img {
+  width: 62%;
+}
+
+@media (max-width: 950px) {
+  .hero-copy {
+    padding-inline: 40px 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: 276px;
+    border-radius: 16px;
+  }
+  .hero-copy {
+    padding: 28px 22px;
+  }
+  .hero-copy p {
+    max-width: min(27ch, 75%);
+  }
+  .hero-art {
+    position: absolute;
+    inset: 0 -80px 0 51%;
+    opacity: 0.45;
+  }
+  .hero-tile {
+    width: 86px;
+  }
+}
